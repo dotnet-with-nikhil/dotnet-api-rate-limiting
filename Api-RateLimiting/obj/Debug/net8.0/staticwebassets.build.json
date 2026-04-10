@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "NHzM7CtcaYZWP8wsL5QngVjLz0AntAaGJqtVZ43eHMw=",
+  "Source": "Api-RateLimiting",
+  "BasePath": "_content/Api-RateLimiting",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
